@@ -1,6 +1,7 @@
 # Python
 __pycache__/
 .ipynb_checkpoints/
+# turkish-text-classification-model/
 
 # macOS
 .DS_Store
